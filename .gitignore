@@ -1,0 +1,9 @@
+# Build artifacts
+*.o
+get-age
+set-age
+
+# Editor/OS noise
+*~
+*.swp
+.DS_Store
